@@ -1,0 +1,65 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* 上部に寄せる */
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f4f4f4;
+    padding-top: 50px; /* 上部に余白 */
+}
+
+.container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 200px; /* 列幅を固定 */
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+button {
+    background-color: #6a0dad; /* 紫色 */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-bottom: 30px; /* 結果との間に余白 */
+}
+
+button:hover {
+    background-color: #4a008d; /* 濃い紫色 */
+}
+
+.result-lines {
+    display: flex;
+    flex-direction: column; /* 縦一列に並べる */
+    align-items: center; /* 中央揃え */
+    min-height: 360px; /* 18行分の高さを確保 (20px/行 * 18行) */
+    justify-content: flex-start;
+}
+
+.line {
+    font-size: 24px; /* 線のサイズ */
+    line-height: 20px; /* 行の高さ */
+    margin: 5px 0; /* 各行の上下の余白 */
+    color: #333;
+    width: 100%; /* 親要素の幅いっぱいに広げる */
+    text-align: center; /* 線を中央に寄せる */
+}
+
+.yin {
+    /* 陰の線 */
+}
+
+.yang {
+    /* 陽の線 */
+}
